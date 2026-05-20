@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <!-- Replace default TWRP recovery with INTEK-specific fork -->
+    <remove-project name="platform/bootable/recovery" />
+
+    <remote name="github"
+            fetch="https://github.com" />
+
+    <project path="bootable/recovery"
+             name="fast1ine/android_bootable_recovery_intek_INTEKS21SI"
+             remote="github"
+             revision="android-9.0" />
+
+    <project path="device/intek/aistb2"
+             name="fast1ine/android_device_intek_INTEKS21SI"
+             remote="github"
+             revision="twrp-aistb2_android-9.0" />
+</manifest>
